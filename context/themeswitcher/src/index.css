@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Tell Tailwind that `dark:` = when `.dark` class is on an ancestor */
+@custom-variant dark (&:where(.dark, .dark *));
